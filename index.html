@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PH Curadoria Imobiliária · Manual de Marca</title>
+<meta name="description" content="Manual de marca da PH Curadoria Imobiliária — conceito, logo, cores, tipografia, aplicações e downloads de todos os arquivos oficiais.">
+<link rel="icon" type="image/png" href="web/transparente_vertical-azul.png">
+
+<style>
+  /* ============ TIPOGRAFIA ============
+     Auxiliar da marca: Acumin Variable Concept (Adobe).
+     Chamada com fallbacks de sistema — se a Adobe Fonts for
+     conectada ao projeto, a família 'acumin-variable' assume. */
+  :root {
+    --fonte: 'acumin-variable','Acumin Variable Concept','Acumin Pro',
+             'Helvetica Neue',Helvetica,Arial,sans-serif;
+  }
+
+  /* ============ TOKENS PH ============ */
+  :root {
+    --verde: #779682;
+    --azul:  #808fa6;
+    --creme: #f0f2e7;
+
+    --tinta:      #46536b;               /* azul profundo p/ texto */
+    --tinta-soft: rgba(70,83,107,0.72);
+    --linha:      rgba(128,143,166,0.28);
+    --card:       #f7f8f1;
+
+    --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px; --s8:64px; --s9:96px;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body {
+    font-family:var(--fonte); font-weight:400;
+    color:var(--tinta); background:var(--creme);
+    line-height:1.65; -webkit-font-smoothing:antialiased;
+  }
+  img { max-width:100%; display:block; }
+
+  .eyebrow {
+    text-transform:uppercase; letter-spacing:0.24em;
+    font-size:0.7rem; color:var(--azul);
+    margin-bottom:var(--s4); display:block; font-weight:600;
+  }
+  section { padding:var(--s9) var(--s6); max-width:1100px; margin:0 auto; }
+  h2 { font-size:2rem; line-height:1.15; margin-bottom:var(--s5); letter-spacing:-0.01em; font-weight:600; }
+  h3 { font-size:1.05rem; font-weight:600; margin-bottom:var(--s4); }
+  .section-intro { max-width:640px; margin-bottom:var(--s7); color:var(--tinta-soft); font-size:1.05rem; }
+
+  /* ============ HERO ============ */
+  .hero {
+    background:var(--azul); color:var(--creme);
+    text-align:center; padding:calc(var(--s9) + 24px) var(--s6);
+  }
+  .hero img.logo { width:400px; max-width:76%; margin:0 auto var(--s7); }
+  .hero .tag {
+    text-transform:uppercase; letter-spacing:0.34em;
+    font-size:0.78rem; opacity:0.85;
+  }
+  .hero h1 { font-size:1rem; font-weight:400; margin-top:var(--s4); opacity:0.7; letter-spacing:0.06em; }
+
+  /* ============ NAV ============ */
+  nav {
+    position:sticky; top:0; z-index:50;
+    background:rgba(240,242,231,0.92); backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--linha);
+    padding:var(--s4) var(--s6);
+    display:flex; gap:var(--s5); justify-content:center; flex-wrap:wrap;
+  }
+  nav a {
+    text-transform:uppercase; letter-spacing:0.14em; font-weight:500;
+    font-size:0.7rem; color:var(--tinta); text-decoration:none; transition:color .2s;
+  }
+  nav a:hover { color:var(--verde); }
+
+  /* ============ CONCEITO ============ */
+  .conceito p + p { margin-top:var(--s5); }
+  .conceito .destaque {
+    border-left:3px solid var(--verde);
+    padding:var(--s5) var(--s6);
+    margin:var(--s7) 0 0;
+    font-size:1.3rem; line-height:1.5; font-weight:500;
+    color:var(--tinta); max-width:720px;
+  }
+  .vilas { display:flex; gap:var(--s4); flex-wrap:wrap; margin-top:var(--s7); }
+  .vilas span {
+    border:1px solid var(--linha); border-radius:100px;
+    padding:6px 18px; font-size:0.78rem;
+    text-transform:uppercase; letter-spacing:0.12em; color:var(--tinta-soft);
+  }
+
+  /* ============ GRIDS DE LOGO ============ */
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:var(--s5); }
+  .card {
+    background:var(--card); border:1px solid var(--linha); border-radius:14px;
+    overflow:hidden; display:flex; flex-direction:column;
+  }
+  .card .preview {
+    aspect-ratio:1/1; display:flex; align-items:center; justify-content:center;
+    padding:var(--s5);
+  }
+  .card .preview img { max-height:100%; object-fit:contain; }
+  .card .preview.bg-creme  { background:var(--creme); }
+  .card .preview.bg-azul   { background:var(--azul); }
+  .card .preview.bg-verde  { background:var(--verde); }
+  .card .preview.bg-branco { background:#ffffff; }
+  .card .preview.bg-preto  { background:#181818; }
+  .card .preview.bg-xadrez {
+    background:
+      linear-gradient(45deg,#e3e5da 25%,transparent 25%,transparent 75%,#e3e5da 75%),
+      linear-gradient(45deg,#e3e5da 25%,transparent 25%,transparent 75%,#e3e5da 75%);
+    background-size:22px 22px; background-position:0 0,11px 11px;
+    background-color:#f7f8f1;
+  }
+  .card .info {
+    border-top:1px solid var(--linha);
+    padding:var(--s4); display:flex; justify-content:space-between;
+    align-items:center; gap:var(--s3);
+  }
+  .card .info span { font-size:0.78rem; color:var(--tinta-soft); }
+  .btn {
+    display:inline-block; text-decoration:none; white-space:nowrap;
+    font-size:0.7rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase;
+    color:var(--creme); background:var(--tinta);
+    padding:8px 16px; border-radius:100px; transition:background .2s;
+  }
+  .btn:hover { background:var(--verde); }
+  .btn.grande { font-size:0.8rem; padding:14px 32px; }
+  .btn.contorno { background:transparent; color:var(--tinta); border:1px solid var(--tinta); }
+  .btn.contorno:hover { color:var(--verde); border-color:var(--verde); }
+
+  .sub-bloco { margin-top:var(--s8); }
+  .sub-bloco:first-of-type { margin-top:0; }
+
+  /* ============ CORES ============ */
+  .cores { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:var(--s5); }
+  .cor { border-radius:14px; overflow:hidden; border:1px solid var(--linha); background:var(--card); }
+  .cor .swatch { height:150px; }
+  .cor .dados { padding:var(--s4) var(--s5); font-size:0.85rem; }
+  .cor .dados strong { display:block; font-size:0.95rem; margin-bottom:4px; }
+  .cor .dados span { display:block; color:var(--tinta-soft); font-size:0.78rem; letter-spacing:0.04em; }
+
+  /* ============ TIPOGRAFIA ============ */
+  .tipo-card {
+    background:var(--card); border:1px solid var(--linha); border-radius:14px;
+    padding:var(--s7) var(--s6);
+  }
+  .tipo-card .specimen { font-size:3.4rem; line-height:1.1; font-weight:500; letter-spacing:0.01em; }
+  .tipo-card .alfabeto { margin-top:var(--s5); color:var(--tinta-soft); font-size:1.05rem; letter-spacing:0.12em; line-height:2; word-break:break-all; }
+  .tipo-card .nota { margin-top:var(--s5); font-size:0.85rem; color:var(--tinta-soft); max-width:560px; }
+
+  /* ============ REGRAS ============ */
+  .regras { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:var(--s5); }
+  .regra {
+    background:var(--card); border:1px solid var(--linha); border-radius:14px;
+    padding:var(--s5) var(--s5);
+  }
+  .regra h3 { color:var(--tinta); }
+  .regra p { font-size:0.9rem; color:var(--tinta-soft); }
+  .regra.nao h3::before { content:"✕  "; color:#b0685f; }
+  .regra.sim h3::before { content:"✓  "; color:var(--verde); }
+
+  /* ============ PAPELARIA ============ */
+  .papelaria-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:var(--s5); }
+  .papelaria-grid .preview { aspect-ratio:3/4; background:#fff; }
+  .papelaria-grid .preview img { max-height:100%; box-shadow:0 8px 30px rgba(70,83,107,0.18); }
+
+  /* ============ DOWNLOADS ============ */
+  .down-final {
+    background:var(--verde); color:var(--creme); border-radius:20px;
+    padding:var(--s8) var(--s6); text-align:center;
+  }
+  .down-final h2 { color:var(--creme); }
+  .down-final p { opacity:0.85; max-width:520px; margin:0 auto var(--s6); }
+  .down-final .botoes { display:flex; gap:var(--s4); justify-content:center; flex-wrap:wrap; }
+  .down-final .btn { background:var(--creme); color:var(--tinta); }
+  .down-final .btn:hover { background:#fff; }
+  .down-final .btn.contorno { background:transparent; color:var(--creme); border:1px solid rgba(240,242,231,0.6); }
+  .down-final .btn.contorno:hover { border-color:var(--creme); }
+
+  footer {
+    text-align:center; padding:var(--s7) var(--s6);
+    font-size:0.75rem; color:var(--tinta-soft);
+    border-top:1px solid var(--linha); letter-spacing:0.08em;
+  }
+
+  @media (max-width:640px) {
+    section { padding:var(--s8) var(--s5); }
+    h2 { font-size:1.6rem; }
+    .tipo-card .specimen { font-size:2.2rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="logo" src="web/fundo-azul_horizontal-creme.png" alt="Logo PH Curadoria Imobiliária">
+  <div class="tag">Manual de Marca</div>
+  <h1>Identidade visual · versões oficiais · downloads</h1>
+</header>
+
+<nav>
+  <a href="#conceito">Conceito</a>
+  <a href="#logo">Logo</a>
+  <a href="#cores">Cores</a>
+  <a href="#tipografia">Tipografia</a>
+  <a href="#versoes">Versões</a>
+  <a href="#regras">Regras de uso</a>
+  <a href="#papelaria">Papelaria</a>
+  <a href="#downloads">Downloads</a>
+</nav>
+
+<!-- ============ CONCEITO ============ -->
+<section id="conceito" class="conceito">
+  <span class="eyebrow">01 · Conceito</span>
+  <h2>Curadoria, não venda.</h2>
+  <p>A PH não é uma imobiliária tradicional. É uma curadoria imobiliária baseada em convicção, verdade e propósito. A PH não vende simplesmente um produto; apresenta aquilo em que acredita.</p>
+  <p>Em todos os empreendimentos que escolheu trabalhar até hoje, foi uma das primeiras a adquirir lotes. Antes de apresentar qualquer projeto para outras pessoas, precisa acreditar a ponto de fazer parte dele também.</p>
+  <div class="destaque">A PH não vende porque está disponível no mercado; apresenta aquilo que compraria, viveria e recomendaria com verdade.</div>
+  <div class="vilas">
+    <span>Vila do Chapéu</span>
+    <span>Vila do Morro</span>
+    <span>Vila da Ilha</span>
+  </div>
+</section>
+
+<!-- ============ LOGO ============ -->
+<section id="logo">
+  <span class="eyebrow">02 · Logo</span>
+  <h2>Um desenho exclusivo.</h2>
+  <p class="section-intro">O símbolo PH foi desenhado exclusivamente para a marca: as letras P e H se conectam em um traço único e contínuo, traduzindo a ligação entre a curadora e cada projeto que apresenta. A marca existe em duas orientações — horizontal e vertical — com o mesmo peso hierárquico; a escolha depende do espaço de aplicação.</p>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));">
+    <div class="card">
+      <div class="preview bg-creme"><img src="web/fundo-creme_horizontal-azul.png" alt="Versão horizontal, azul sobre creme"></div>
+      <div class="info"><span>Horizontal · azul</span><a class="btn" href="logos/fundo-creme/horizontal-azul.png" download>Baixar</a></div>
+    </div>
+    <div class="card">
+      <div class="preview bg-creme"><img src="web/fundo-creme_vertical-verde.png" alt="Versão vertical, verde sobre creme"></div>
+      <div class="info"><span>Vertical · verde</span><a class="btn" href="logos/fundo-creme/vertical-verde.png" download>Baixar</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CORES ============ -->
+<section id="cores">
+  <span class="eyebrow">03 · Cores</span>
+  <h2>Paleta.</h2>
+  <p class="section-intro">Três cores, nenhum excesso. O verde e o azul dividem o protagonismo — nunca competem na mesma peça — e o creme é a base que dá respiro a tudo. Valores CMYK e RGB indicados como referência de conversão.</p>
+  <div class="cores">
+    <div class="cor">
+      <div class="swatch" style="background:#779682;"></div>
+      <div class="dados">
+        <strong>Verde PH</strong>
+        <span>HEX #779682</span>
+        <span>RGB 119 · 150 · 130</span>
+        <span>CMYK 21 · 0 · 13 · 41</span>
+      </div>
+    </div>
+    <div class="cor">
+      <div class="swatch" style="background:#808fa6;"></div>
+      <div class="dados">
+        <strong>Azul PH</strong>
+        <span>HEX #808FA6</span>
+        <span>RGB 128 · 143 · 166</span>
+        <span>CMYK 23 · 14 · 0 · 35</span>
+      </div>
+    </div>
+    <div class="cor">
+      <div class="swatch" style="background:#f0f2e7; border-bottom:1px solid var(--linha);"></div>
+      <div class="dados">
+        <strong>Creme PH</strong>
+        <span>HEX #F0F2E7</span>
+        <span>RGB 240 · 242 · 231</span>
+        <span>CMYK 1 · 0 · 5 · 5</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TIPOGRAFIA ============ -->
+<section id="tipografia">
+  <span class="eyebrow">04 · Tipografia</span>
+  <h2>Acumin Variable Concept.</h2>
+  <p class="section-intro">O logo é um desenho exclusivo — não é tipografia e não deve ser reconstruído com fontes. A Acumin Variable Concept (Default) é a fonte auxiliar da marca: aparece na assinatura “curadoria imobiliária” e em todos os textos de apoio.</p>
+  <div class="tipo-card">
+    <div class="specimen">Curadoria imobiliária</div>
+    <div class="alfabeto">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789</div>
+    <p class="nota">Fonte Adobe, disponível via Adobe Fonts (Creative Cloud). Em ambientes sem a fonte instalada, usar Helvetica Neue como substituta temporária — nunca em peças finais.</p>
+  </div>
+</section>
+
+<!-- ============ VERSÕES ============ -->
+<section id="versoes">
+  <span class="eyebrow">05 · Versões</span>
+  <h2>Todas as versões oficiais.</h2>
+  <p class="section-intro">Arquivos PNG em alta resolução (4500 × 4500 px). Use sempre o arquivo original — nunca recolora, redesenhe ou exporte a partir de prints.</p>
+
+  <div class="sub-bloco">
+    <h3>Sobre fundo creme</h3>
+    <div class="grid">
+      <div class="card"><div class="preview bg-creme"><img src="web/fundo-creme_horizontal-azul.png" alt="Horizontal azul sobre creme"></div><div class="info"><span>Horizontal · azul</span><a class="btn" href="logos/fundo-creme/horizontal-azul.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-creme"><img src="web/fundo-creme_horizontal-verde.png" alt="Horizontal verde sobre creme"></div><div class="info"><span>Horizontal · verde</span><a class="btn" href="logos/fundo-creme/horizontal-verde.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-creme"><img src="web/fundo-creme_vertical-azul.png" alt="Vertical azul sobre creme"></div><div class="info"><span>Vertical · azul</span><a class="btn" href="logos/fundo-creme/vertical-azul.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-creme"><img src="web/fundo-creme_vertical-verde.png" alt="Vertical verde sobre creme"></div><div class="info"><span>Vertical · verde</span><a class="btn" href="logos/fundo-creme/vertical-verde.png" download>Baixar</a></div></div>
+    </div>
+  </div>
+
+  <div class="sub-bloco">
+    <h3>Sobre fundo de cor</h3>
+    <div class="grid">
+      <div class="card"><div class="preview bg-azul"><img src="web/fundo-azul_horizontal-creme.png" alt="Horizontal creme sobre azul"></div><div class="info"><span>Horizontal · fundo azul</span><a class="btn" href="logos/fundo-azul/horizontal-creme.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-azul"><img src="web/fundo-azul_vertical-creme.png" alt="Vertical creme sobre azul"></div><div class="info"><span>Vertical · fundo azul</span><a class="btn" href="logos/fundo-azul/vertical-creme.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-verde"><img src="web/fundo-verde_horizontal-creme.png" alt="Horizontal creme sobre verde"></div><div class="info"><span>Horizontal · fundo verde</span><a class="btn" href="logos/fundo-verde/horizontal-creme.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-verde"><img src="web/fundo-verde_vertical-creme.png" alt="Vertical creme sobre verde"></div><div class="info"><span>Vertical · fundo verde</span><a class="btn" href="logos/fundo-verde/vertical-creme.png" download>Baixar</a></div></div>
+    </div>
+  </div>
+
+  <div class="sub-bloco">
+    <h3>Fundo transparente</h3>
+    <div class="grid">
+      <div class="card"><div class="preview bg-xadrez"><img src="web/transparente_horizontal-azul.png" alt="Horizontal azul transparente"></div><div class="info"><span>Horizontal · azul</span><a class="btn" href="logos/transparente/horizontal-azul.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-xadrez"><img src="web/transparente_vertical-azul.png" alt="Vertical azul transparente"></div><div class="info"><span>Vertical · azul</span><a class="btn" href="logos/transparente/vertical-azul.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-xadrez"><img src="web/transparente_horizontal-verde.png" alt="Horizontal verde transparente"></div><div class="info"><span>Horizontal · verde</span><a class="btn" href="logos/transparente/horizontal-verde.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-xadrez"><img src="web/transparente_vertical-verde.png" alt="Vertical verde transparente"></div><div class="info"><span>Vertical · verde</span><a class="btn" href="logos/transparente/vertical-verde.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-azul"><img src="web/transparente_horizontal-creme.png" alt="Horizontal creme transparente"></div><div class="info"><span>Horizontal · creme</span><a class="btn" href="logos/transparente/horizontal-creme.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-verde"><img src="web/transparente_vertical-creme.png" alt="Vertical creme transparente"></div><div class="info"><span>Vertical · creme</span><a class="btn" href="logos/transparente/vertical-creme.png" download>Baixar</a></div></div>
+    </div>
+  </div>
+
+  <div class="sub-bloco">
+    <h3>Preto e branco</h3>
+    <div class="grid">
+      <div class="card"><div class="preview bg-branco"><img src="web/pb_horizontal-preta-fundo-branco.png" alt="Horizontal preta sobre branco"></div><div class="info"><span>Horizontal · preta</span><a class="btn" href="logos/pb/horizontal-preta-fundo-branco.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-branco"><img src="web/pb_vertical-preta-fundo-branco.png" alt="Vertical preta sobre branco"></div><div class="info"><span>Vertical · preta</span><a class="btn" href="logos/pb/vertical-preta-fundo-branco.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-preto"><img src="web/pb_horizontal-branca-fundo-preto.png" alt="Horizontal branca sobre preto"></div><div class="info"><span>Horizontal · branca</span><a class="btn" href="logos/pb/horizontal-branca-fundo-preto.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-preto"><img src="web/pb_vertical-branca-fundo-preto.png" alt="Vertical branca sobre preto"></div><div class="info"><span>Vertical · branca</span><a class="btn" href="logos/pb/vertical-branca-fundo-preto.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-xadrez"><img src="web/pb_horizontal-preta-transparente.png" alt="Horizontal preta transparente"></div><div class="info"><span>Horizontal · preta · transp.</span><a class="btn" href="logos/pb/horizontal-preta-transparente.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-xadrez"><img src="web/pb_vertical-preta-transparente.png" alt="Vertical preta transparente"></div><div class="info"><span>Vertical · preta · transp.</span><a class="btn" href="logos/pb/vertical-preta-transparente.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-preto"><img src="web/pb_horizontal-branca-transparente.png" alt="Horizontal branca transparente"></div><div class="info"><span>Horizontal · branca · transp.</span><a class="btn" href="logos/pb/horizontal-branca-transparente.png" download>Baixar</a></div></div>
+      <div class="card"><div class="preview bg-preto"><img src="web/pb_vertical-branca-transparente.png" alt="Vertical branca transparente"></div><div class="info"><span>Vertical · branca · transp.</span><a class="btn" href="logos/pb/vertical-branca-transparente.png" download>Baixar</a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REGRAS ============ -->
+<section id="regras">
+  <span class="eyebrow">06 · Regras de uso</span>
+  <h2>O que preservar.</h2>
+  <p class="section-intro">Poucas regras, sempre respeitadas. Em caso de dúvida, use uma das versões oficiais desta página sem nenhuma alteração.</p>
+  <div class="regras">
+    <div class="regra sim"><h3>Área de respiro</h3><p>Mantenha ao redor do logo um espaço livre equivalente à altura da haste do “H”. Nada encosta na marca: nem texto, nem borda, nem outra logo.</p></div>
+    <div class="regra sim"><h3>Tamanho mínimo</h3><p>Versão horizontal: 100 px / 25 mm de largura. Versão vertical: 60 px / 15 mm. Abaixo disso a assinatura “curadoria imobiliária” perde leitura — use o símbolo sem assinatura.</p></div>
+    <div class="regra sim"><h3>Contraste sempre</h3><p>Azul e verde sobre creme ou branco; creme sobre azul ou verde. Sobre fotos, use a versão creme ou branca em áreas de baixo detalhe.</p></div>
+    <div class="regra nao"><h3>Não distorcer</h3><p>Nunca estique, incline, rotacione ou aplique sombras, contornos e efeitos ao logo.</p></div>
+    <div class="regra nao"><h3>Não recolorir</h3><p>As únicas cores permitidas são as da paleta oficial, além de preto e branco. Nunca aplique gradientes ou outras cores.</p></div>
+    <div class="regra nao"><h3>Não reconstruir</h3><p>O desenho é exclusivo. Não recrie o logo com fontes, não altere o espaçamento entre as letras e não separe elementos do traço.</p></div>
+  </div>
+</section>
+
+<!-- ============ PAPELARIA ============ -->
+<section id="papelaria">
+  <span class="eyebrow">07 · Papelaria</span>
+  <h2>Aplicações oficiais.</h2>
+  <p class="section-intro">Cartões de visita e papel timbrado prontos para produção, em PDF de alta qualidade.</p>
+  <div class="papelaria-grid grid">
+    <div class="card"><div class="preview bg-creme"><img src="web/papel-timbrado-azul.jpg" alt="Papel timbrado azul"></div><div class="info"><span>Timbrado · azul (PNG)</span><a class="btn" href="papelaria/papel-timbrado-azul.png" download>Baixar</a></div></div>
+    <div class="card"><div class="preview bg-creme"><img src="web/papel-timbrado-verde.jpg" alt="Papel timbrado verde"></div><div class="info"><span>Timbrado · verde (PNG)</span><a class="btn" href="papelaria/papel-timbrado-verde.png" download>Baixar</a></div></div>
+    <div class="card">
+      <div class="preview bg-creme" style="flex-direction:column; gap:var(--s4); text-align:center;">
+        <strong style="font-size:1.6rem;">PDF</strong>
+        <span style="font-size:0.85rem; color:var(--tinta-soft); max-width:200px;">Arquivos fechados para gráfica</span>
+      </div>
+      <div class="info" style="flex-direction:column; align-items:stretch; gap:var(--s3);">
+        <a class="btn" href="papelaria/cartao-de-visitas-azul.pdf" download>Cartão de visitas · azul</a>
+        <a class="btn" href="papelaria/cartao-de-visitas-vertical.pdf" download>Cartão de visitas · vertical</a>
+        <a class="btn" href="papelaria/papel-timbrado.pdf" download>Papel timbrado · PDF</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOWNLOADS ============ -->
+<section id="downloads">
+  <span class="eyebrow">08 · Downloads</span>
+  <div class="down-final">
+    <h2>Tudo em um lugar.</h2>
+    <p>Pacote completo com todas as versões da logo em PNG alta resolução, arquivos vetoriais editáveis e papelaria pronta para produção.</p>
+    <div class="botoes">
+      <a class="btn grande" href="downloads/ph-marca-completa.zip" download>Baixar pacote completo (.zip · 7,8 MB)</a>
+      <a class="btn grande contorno" href="arquivos/logo-ph.ai" download>Vetor .AI</a>
+      <a class="btn grande contorno" href="arquivos/logo-ph.pdf" download>Vetor .PDF</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  PH · CURADORIA IMOBILIÁRIA — MANUAL DE MARCA · USO INTERNO E DE PARCEIROS
+</footer>
+
+</body>
+</html>
