@@ -173,6 +173,7 @@
   .mockup {
     border-radius:16px; overflow:hidden; border:1px solid var(--linha);
     margin-bottom:var(--s7); background:var(--card);
+    max-width:520px;   /* mockups são verticais 3:4 — sem limite ocupam a tela toda */
   }
   .mockup img { width:100%; }
   .mockup figcaption {
@@ -186,6 +187,14 @@
   .adesivos .preview img { max-height:92%; width:auto; }
   .adesivos .info { flex-direction:column; align-items:stretch; gap:var(--s3); text-align:center; }
   .adesivos .info span { font-size:0.75rem; }
+
+  /* ============ ESTAMPAS DE CAMISA ============ */
+  /* colunas fixas: a estampa é vertical e estoura se a coluna crescer */
+  .estampas { grid-template-columns:repeat(auto-fill,minmax(200px,230px)); }
+  .estampas .preview { aspect-ratio:3/4; }
+  .estampas .preview img { max-height:78%; width:auto; }
+  .estampas .info { flex-direction:column; align-items:stretch; gap:var(--s3); text-align:center; }
+  .estampas .info span { font-size:0.75rem; }
 
   /* ============ DOWNLOADS ============ */
   .down-final {
@@ -449,19 +458,19 @@
     <figcaption>Tecidos aprovados — marrom, creme, verde e azul, com a estampa no peito à esquerda.</figcaption>
   </figure>
 
-  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));">
+  <div class="grid estampas">
     <div class="card">
-      <div class="preview bg-creme"><img src="aplicacoes/camisas/estampa-marrom.svg" alt="Estampa marrom para tecidos claros" style="max-height:80%;"></div>
-      <div class="info" style="flex-direction:column; align-items:stretch; gap:var(--s3);">
-        <span>Estampa marrom · tecidos claros</span>
+      <div class="preview bg-creme"><img src="aplicacoes/camisas/estampa-marrom.svg" alt="Estampa marrom para tecidos claros"></div>
+      <div class="info">
+        <span>Marrom · tecidos claros</span>
         <a class="btn" href="aplicacoes/camisas/estampa-marrom.svg" download>Baixar SVG</a>
         <a class="btn contorno" href="aplicacoes/camisas/estampa-marrom.png" download>Baixar PNG</a>
       </div>
     </div>
     <div class="card">
-      <div class="preview bg-marrom"><img src="aplicacoes/camisas/estampa-creme.svg" alt="Estampa creme para tecidos escuros" style="max-height:80%;"></div>
-      <div class="info" style="flex-direction:column; align-items:stretch; gap:var(--s3);">
-        <span>Estampa creme · tecidos escuros</span>
+      <div class="preview bg-marrom"><img src="aplicacoes/camisas/estampa-creme.svg" alt="Estampa creme para tecidos escuros"></div>
+      <div class="info">
+        <span>Creme · tecidos escuros</span>
         <a class="btn" href="aplicacoes/camisas/estampa-creme.svg" download>Baixar SVG</a>
         <a class="btn contorno" href="aplicacoes/camisas/estampa-creme.png" download>Baixar PNG</a>
       </div>
