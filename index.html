@@ -19,9 +19,10 @@
 
   /* ============ TOKENS PH ============ */
   :root {
-    --verde: #779682;
-    --azul:  #808fa6;
-    --creme: #f0f2e7;
+    --verde:  #779682;
+    --azul:   #808fa6;
+    --creme:  #f0f2e7;
+    --marrom: #5c4636;
 
     --tinta:      #46536b;               /* azul profundo p/ texto */
     --tinta-soft: rgba(70,83,107,0.72);
@@ -105,6 +106,7 @@
   .card .preview.bg-creme  { background:var(--creme); }
   .card .preview.bg-azul   { background:var(--azul); }
   .card .preview.bg-verde  { background:var(--verde); }
+  .card .preview.bg-marrom { background:var(--marrom); }
   .card .preview.bg-branco { background:#ffffff; }
   .card .preview.bg-preto  { background:#181818; }
   .card .preview.bg-xadrez {
@@ -167,6 +169,24 @@
   .papelaria-grid .preview { aspect-ratio:3/4; background:#fff; }
   .papelaria-grid .preview img { max-height:100%; box-shadow:0 8px 30px rgba(70,83,107,0.18); }
 
+  /* ============ MOCKUP EM USO ============ */
+  .mockup {
+    border-radius:16px; overflow:hidden; border:1px solid var(--linha);
+    margin-bottom:var(--s7); background:var(--card);
+  }
+  .mockup img { width:100%; }
+  .mockup figcaption {
+    padding:var(--s4) var(--s5); font-size:0.8rem; color:var(--tinta-soft);
+    border-top:1px solid var(--linha); letter-spacing:0.04em;
+  }
+
+  /* ============ ADESIVOS ============ */
+  .adesivos { grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); }
+  .adesivos .preview { aspect-ratio:3/4; }
+  .adesivos .preview img { max-height:92%; width:auto; }
+  .adesivos .info { flex-direction:column; align-items:stretch; gap:var(--s3); text-align:center; }
+  .adesivos .info span { font-size:0.75rem; }
+
   /* ============ DOWNLOADS ============ */
   .down-final {
     background:var(--verde); color:var(--creme); border-radius:20px;
@@ -209,6 +229,8 @@
   <a href="#versoes">Versões</a>
   <a href="#regras">Regras de uso</a>
   <a href="#papelaria">Papelaria</a>
+  <a href="#adesivos">Adesivos</a>
+  <a href="#camisas">Camisas</a>
   <a href="#downloads">Downloads</a>
 </nav>
 
@@ -247,7 +269,7 @@
 <section id="cores">
   <span class="eyebrow">03 · Cores</span>
   <h2>Paleta.</h2>
-  <p class="section-intro">Três cores, nenhum excesso. O verde e o azul dividem o protagonismo — nunca competem na mesma peça — e o creme é a base que dá respiro a tudo. Valores CMYK e RGB indicados como referência de conversão.</p>
+  <p class="section-intro">Quatro cores, nenhum excesso. Verde, azul e marrom dividem o protagonismo — nunca competem na mesma peça — e o creme é a base que dá respiro a tudo. Valores CMYK e RGB indicados como referência de conversão.</p>
   <div class="cores">
     <div class="cor">
       <div class="swatch" style="background:#779682;"></div>
@@ -265,6 +287,15 @@
         <span>HEX #808FA6</span>
         <span>RGB 128 · 143 · 166</span>
         <span>CMYK 23 · 14 · 0 · 35</span>
+      </div>
+    </div>
+    <div class="cor">
+      <div class="swatch" style="background:#5c4636;"></div>
+      <div class="dados">
+        <strong>Marrom PH</strong>
+        <span>HEX #5C4636</span>
+        <span>RGB 92 · 70 · 54</span>
+        <span>CMYK 0 · 24 · 41 · 64</span>
       </div>
     </div>
     <div class="cor">
@@ -352,7 +383,7 @@
   <div class="regras">
     <div class="regra sim"><h3>Área de respiro</h3><p>Mantenha ao redor do logo um espaço livre equivalente à altura da haste do “H”. Nada encosta na marca: nem texto, nem borda, nem outra logo.</p></div>
     <div class="regra sim"><h3>Tamanho mínimo</h3><p>Versão horizontal: 100 px / 25 mm de largura. Versão vertical: 60 px / 15 mm. Abaixo disso a assinatura “curadoria imobiliária” perde leitura — use o símbolo sem assinatura.</p></div>
-    <div class="regra sim"><h3>Contraste sempre</h3><p>Azul e verde sobre creme ou branco; creme sobre azul ou verde. Sobre fotos, use a versão creme ou branca em áreas de baixo detalhe.</p></div>
+    <div class="regra sim"><h3>Contraste sempre</h3><p>Azul, verde e marrom sobre creme ou branco; creme sobre azul, verde ou marrom. Sobre fotos, use a versão creme ou branca em áreas de baixo detalhe.</p></div>
     <div class="regra nao"><h3>Não distorcer</h3><p>Nunca estique, incline, rotacione ou aplique sombras, contornos e efeitos ao logo.</p></div>
     <div class="regra nao"><h3>Não recolorir</h3><p>As únicas cores permitidas são as da paleta oficial, além de preto e branco. Nunca aplique gradientes ou outras cores.</p></div>
     <div class="regra nao"><h3>Não reconstruir</h3><p>O desenho é exclusivo. Não recrie o logo com fontes, não altere o espaçamento entre as letras e não separe elementos do traço.</p></div>
@@ -381,14 +412,71 @@
   </div>
 </section>
 
+<!-- ============ ADESIVOS ============ -->
+<section id="adesivos">
+  <span class="eyebrow">08 · Adesivos</span>
+  <h2>Selo em qualquer superfície.</h2>
+  <p class="section-intro">O adesivo reduz a marca ao essencial: o símbolo dentro de uma cápsula de cantos totalmente arredondados. Seis combinações oficiais — três com fundo de cor e três com o símbolo colorido sobre creme. Arquivos em SVG (vetor, escala livre) e o conjunto fechado em .AI e .PDF para recorte.</p>
+
+  <figure class="mockup">
+    <img src="web/mockup-adesivos.jpg" alt="Adesivos PH aplicados em pranchas de surf">
+    <figcaption>Aplicação em uso — o adesivo funciona bem em superfícies lisas e claras, sempre isolado de outros selos.</figcaption>
+  </figure>
+
+  <div class="grid adesivos">
+    <div class="card"><div class="preview bg-creme"><img src="aplicacoes/adesivos/adesivo-fundo-marrom.svg" alt="Adesivo fundo marrom"></div><div class="info"><span>Fundo marrom</span><a class="btn" href="aplicacoes/adesivos/adesivo-fundo-marrom.svg" download>Baixar SVG</a></div></div>
+    <div class="card"><div class="preview bg-creme"><img src="aplicacoes/adesivos/adesivo-fundo-azul.svg" alt="Adesivo fundo azul"></div><div class="info"><span>Fundo azul</span><a class="btn" href="aplicacoes/adesivos/adesivo-fundo-azul.svg" download>Baixar SVG</a></div></div>
+    <div class="card"><div class="preview bg-creme"><img src="aplicacoes/adesivos/adesivo-fundo-verde.svg" alt="Adesivo fundo verde"></div><div class="info"><span>Fundo verde</span><a class="btn" href="aplicacoes/adesivos/adesivo-fundo-verde.svg" download>Baixar SVG</a></div></div>
+    <div class="card"><div class="preview bg-branco"><img src="aplicacoes/adesivos/adesivo-marrom-fundo-creme.svg" alt="Adesivo marrom sobre creme"></div><div class="info"><span>Marrom · fundo creme</span><a class="btn" href="aplicacoes/adesivos/adesivo-marrom-fundo-creme.svg" download>Baixar SVG</a></div></div>
+    <div class="card"><div class="preview bg-branco"><img src="aplicacoes/adesivos/adesivo-azul-fundo-creme.svg" alt="Adesivo azul sobre creme"></div><div class="info"><span>Azul · fundo creme</span><a class="btn" href="aplicacoes/adesivos/adesivo-azul-fundo-creme.svg" download>Baixar SVG</a></div></div>
+    <div class="card"><div class="preview bg-branco"><img src="aplicacoes/adesivos/adesivo-verde-fundo-creme.svg" alt="Adesivo verde sobre creme"></div><div class="info"><span>Verde · fundo creme</span><a class="btn" href="aplicacoes/adesivos/adesivo-verde-fundo-creme.svg" download>Baixar SVG</a></div></div>
+  </div>
+
+  <div class="botoes" style="display:flex; gap:var(--s4); flex-wrap:wrap; margin-top:var(--s6);">
+    <a class="btn grande contorno" href="aplicacoes/adesivos/adesivos-ph.pdf" download>Conjunto para impressão · PDF</a>
+    <a class="btn grande contorno" href="aplicacoes/adesivos/adesivos-ph.ai" download>Editável · AI</a>
+  </div>
+</section>
+
+<!-- ============ CAMISAS ============ -->
+<section id="camisas">
+  <span class="eyebrow">09 · Camisas</span>
+  <h2>Vestir a curadoria.</h2>
+  <p class="section-intro">Estampa discreta no peito, sempre na versão vertical do logo: marrom sobre tecidos claros, creme sobre tecidos escuros. A camisa nunca leva a marca ampliada nas costas nem em outra cor além dessas duas.</p>
+
+  <figure class="mockup">
+    <img src="web/mockup-camisas.jpg" alt="Camisas PH nas cores marrom, creme, verde e azul">
+    <figcaption>Tecidos aprovados — marrom, creme, verde e azul, com a estampa no peito à esquerda.</figcaption>
+  </figure>
+
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));">
+    <div class="card">
+      <div class="preview bg-creme"><img src="aplicacoes/camisas/estampa-marrom.svg" alt="Estampa marrom para tecidos claros" style="max-height:80%;"></div>
+      <div class="info" style="flex-direction:column; align-items:stretch; gap:var(--s3);">
+        <span>Estampa marrom · tecidos claros</span>
+        <a class="btn" href="aplicacoes/camisas/estampa-marrom.svg" download>Baixar SVG</a>
+        <a class="btn contorno" href="aplicacoes/camisas/estampa-marrom.png" download>Baixar PNG</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="preview bg-marrom"><img src="aplicacoes/camisas/estampa-creme.svg" alt="Estampa creme para tecidos escuros" style="max-height:80%;"></div>
+      <div class="info" style="flex-direction:column; align-items:stretch; gap:var(--s3);">
+        <span>Estampa creme · tecidos escuros</span>
+        <a class="btn" href="aplicacoes/camisas/estampa-creme.svg" download>Baixar SVG</a>
+        <a class="btn contorno" href="aplicacoes/camisas/estampa-creme.png" download>Baixar PNG</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ DOWNLOADS ============ -->
 <section id="downloads">
-  <span class="eyebrow">08 · Downloads</span>
+  <span class="eyebrow">10 · Downloads</span>
   <div class="down-final">
     <h2>Tudo em um lugar.</h2>
-    <p>Pacote completo com todas as versões da logo em PNG alta resolução, arquivos vetoriais editáveis e papelaria pronta para produção.</p>
+    <p>Pacote completo com todas as versões da logo em PNG alta resolução, arquivos vetoriais editáveis, papelaria, adesivos e estampas de camisa prontos para produção.</p>
     <div class="botoes">
-      <a class="btn grande" href="downloads/ph-marca-completa.zip" download>Baixar pacote completo (.zip · 7,8 MB)</a>
+      <a class="btn grande" href="downloads/ph-marca-completa.zip" download>Baixar pacote completo (.zip · 14 MB)</a>
       <a class="btn grande contorno" href="arquivos/logo-ph.ai" download>Vetor .AI</a>
       <a class="btn grande contorno" href="arquivos/logo-ph.pdf" download>Vetor .PDF</a>
     </div>
